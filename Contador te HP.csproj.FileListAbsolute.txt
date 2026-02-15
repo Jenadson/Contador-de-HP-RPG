@@ -1,0 +1,11 @@
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\bin\Release\Contador te HP.exe.config
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\bin\Release\Contador te HP.exe
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\bin\Release\Contador te HP.pdb
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\obj\Release\Contador te HP.csproj.AssemblyReference.cache
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\obj\Release\Contador_te_HP.Form1.resources
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\obj\Release\Contador_te_HP.Properties.Resources.resources
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\obj\Release\Contador te HP.csproj.GenerateResource.cache
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\obj\Release\Contador te HP.csproj.CoreCompileInputs.cache
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\obj\Release\Contador te HP.exe
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\obj\Release\Contador te HP.pdb
+C:\Users\Jenadson\Documents\Aulas c#\Contador te HP\Contador te HP\obj\Release\Contador te HP.exe.config
